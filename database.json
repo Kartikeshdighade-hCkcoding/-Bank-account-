@@ -1,0 +1,50 @@
+[
+  {
+    "name": "kartik dighade",
+    "age": 18,
+    "email": "karsh@gmail.com",
+    "AccountNo.": "7GE794N5N557",
+    "pin": 2908,
+    "balance": 0
+  },
+  {
+    "name": "kartik dighade",
+    "age": 18,
+    "email": "karsh@gmail.com",
+    "AccountNo.": "L2VX186G8765",
+    "pin": 2908,
+    "balance": 0
+  },
+  {
+    "name": "kartikesh",
+    "age": 18,
+    "email": "karsh@gmail.com",
+    "AccountNo.": "330Z9K64H1W6",
+    "pin": 1234,
+    "balance": 0
+  },
+  {
+    "name": "karshiya",
+    "age": 18,
+    "email": "Karsh@gmail.com",
+    "AccountNo.": "F2V99116S2G1",
+    "pin": 2908,
+    "balance": 100000000
+  },
+  {
+    "name": "pravin dighade",
+    "age": 47,
+    "email": "pravindighade@gmail.com",
+    "AccountNo.": "1Q3M630QQ314",
+    "pin": 9999,
+    "balance": 0
+  },
+  {
+    "name": "pravin dighade",
+    "age": 47,
+    "email": "pravindighade@gmail.com",
+    "AccountNo.": "78X17VIB1546",
+    "pin": 9999,
+    "balance": 99999900
+  }
+]
